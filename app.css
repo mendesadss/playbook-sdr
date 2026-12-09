@@ -45,7 +45,7 @@ button:focus-visible,select:focus-visible,.fk:focus-visible{outline:3px solid va
  .mobile-picker{display:block}
  .app-toast{bottom:calc(76px + env(safe-area-inset-bottom,0px));width:max-content}
 }
-@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
+
 .vartabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 /* Texto que o SDR troca antes de enviar */
 .bbl .ph{background:#FFE58A;color:#3A2A00;border-radius:4px;padding:0 3px;font-weight:600}
@@ -104,3 +104,21 @@ button:focus-visible,select:focus-visible,.fk:focus-visible{outline:3px solid va
 .qr-single .qr-back{display:block;margin-top:14px}
 .qr-link.active{color:var(--text);font-weight:700}
 @media(max-width:767px){.qr-index{display:none}.qr-select{display:block}.side-tools{display:none}.mobile-tools{display:block;margin-bottom:16px}.qr-index{grid-template-columns:1fr}.subtab-sep{display:none}}
+
+/* Acabamento (fase 6): resposta no toque, entrada do aviso e movimento reduzido */
+button,.fk,select{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+.bbl-copy:active,.tab:active,.subtab:active,.tool-btn:active,.qr-link:active,.route-buttons button:active,.search-hit:active{transform:scale(.94);transition:transform 80ms ease-out}
+.tab:active,.subtab:active,.tool-btn:active,.qr-link:active,.search-hit:active{transform:scale(.97)}
+.fk:active{transform:translateY(0) scale(.99);transition:transform 80ms ease-out}
+.bbl-copy.copied .ic-check{animation:pop .22s cubic-bezier(.2,.9,.3,1.2)}
+@keyframes pop{from{transform:scale(.4);opacity:0}to{transform:none;opacity:1}}
+.app-toast:not(:empty){animation:toast-in .2s ease-out}
+@keyframes toast-in{from{opacity:0;transform:translate(-50%,8px)}to{opacity:1;transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){
+ html{scroll-behavior:auto!important}
+ .panel.active,.subpanel.active,.bbl-copy.copied .ic-check{animation:none!important}
+ .app-toast:not(:empty){animation:fade-only .15s ease-out}
+ .fk:hover,.fk:active,button:active{transform:none!important}
+ .chev{transition:none}
+}
+@keyframes fade-only{from{opacity:0}to{opacity:1}}
