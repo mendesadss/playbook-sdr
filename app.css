@@ -148,3 +148,16 @@ body .card{border-radius:14px;box-shadow:var(--shadow-card)}
 body .tab,body .tool-btn,body .next-step{border-radius:9px}
 .rc .n,.ab .pc{font-variant-numeric:tabular-nums}
 @media(max-width:767px){ body .topbar{background:var(--bg)} body .brand{display:none} }
+
+/* Seletor de tema: Claro, Noturno, Automático */
+.theme-pick{margin-top:14px}
+.theme-label{display:block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint);margin-bottom:6px}
+.theme-seg{display:flex;gap:2px;padding:3px;border:1px solid var(--border);border-radius:9px;background:var(--panel2)}
+.theme-opt{flex:1 1 auto;min-height:36px;padding:6px 5px;white-space:nowrap;border:0;border-radius:7px;background:none;color:var(--muted);font:inherit;font-size:12.5px;cursor:pointer}
+.theme-opt:hover{color:var(--text)}
+.theme-opt.active{background:var(--panel);color:var(--text);font-weight:700;box-shadow:var(--shadow-card)}
+.theme-opt:active{transform:scale(.97);transition:transform 80ms ease-out}
+.mobile-tools .theme-pick{display:flex;align-items:center;gap:10px;margin-top:10px}
+.mobile-tools .theme-label{margin:0}
+.mobile-tools .theme-seg{flex:1}
+.mobile-tools .theme-opt{min-height:40px;font-size:13.5px}
