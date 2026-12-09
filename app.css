@@ -161,3 +161,11 @@ body .tab,body .tool-btn,body .next-step{border-radius:9px}
 .mobile-tools .theme-label{margin:0}
 .mobile-tools .theme-seg{flex:1}
 .mobile-tools .theme-opt{min-height:40px;font-size:13.5px}
+
+/* Sub-trilhas em grade: 3 colunas iguais, um rótulo por etapa (desktop) */
+@media(min-width:768px){
+body .subtabs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+body .subtab{text-align:center}
+body .subtab-sep,body .subtab-sep.break{grid-column:1/-1;padding:10px 0 0;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--faint)}
+body .subtabs > .subtab-sep:first-child{padding-top:0}
+}

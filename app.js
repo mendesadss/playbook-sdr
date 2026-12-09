@@ -63,7 +63,9 @@
   }
   // Separar etapas em sequência das rotas alternativas.
   const sep=(before,text,cls='')=>{const b=document.querySelector(before);if(b)b.before(el('span','subtab-sep '+cls,text));};
+  sep('#subtabsA [data-sub="a0"]','Comece aqui');
   sep('#subtabsA [data-sub="anovo"]','Depois, uma rota');
+  sep('#subtabsB [data-sub="b0"]','Comece aqui');
   sep('#subtabsB [data-sub="b1"]','Depois, uma área');
   sep('#subtabsB [data-sub="bf"]','No fim, para todas as áreas','break');
 
