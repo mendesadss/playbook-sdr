@@ -67,6 +67,12 @@
   sep('#subtabsB [data-sub="b1"]','Depois, uma área');
   sep('#subtabsB [data-sub="bf"]','No fim, para todas as áreas','break');
 
+  // Fechamento: atalhos para cada etapa, sem rolar 3 telas até o telefone.
+  {const bf=document.getElementById('sub-bf');if(bf){const nav=el('nav','step-jumps');nav.setAttribute('aria-label','Etapas do fechamento');nav.append(el('span','step-jumps-label','Ir para'));
+    bf.querySelectorAll(':scope > .card').forEach(card=>{const tag=card.querySelector('.card-tag');if(!tag)return;const [code,name]=tag.textContent.split(' · ');const b=el('button','step-jump');b.type='button';b.title=tag.textContent;b.append(el('b','',code),document.createTextNode(name?' '+({'reação à ponte':'reação','recapitulação com prioridade':'recapitulação','captura do telefone':'telefone'}[name]||name):''));
+      b.addEventListener('click',()=>{card.scrollIntoView({block:'start',behavior:'instant'});card.classList.remove('flash');void card.offsetWidth;card.classList.add('flash');});nav.append(b);});
+    bf.prepend(nav);}}
+
   // A0: botões de rota no próprio card.
   {
     const box=el('div','route-buttons');
