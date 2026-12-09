@@ -1,14 +1,14 @@
-const CACHE = "playbook-sdr-v31";
+const CACHE = "playbook-sdr-v32";
 const ASSETS = [
   "./",
   "./index.html",
   "./app.css",
   "./app.js",
   "./manifest.webmanifest",
-  "./icon.svg",
-  "./icon-180.png",
-  "./icon-192.png",
-  "./icon-512.png",
+  "./gb-icon.svg",
+  "./gb-icon-180.png",
+  "./gb-icon-192.png",
+  "./gb-icon-512.png",
   "./fonts/inter-latin-v1.woff2",
   "./fonts/inter-tight-800-latin-v1.woff2"
 ];
