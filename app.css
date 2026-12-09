@@ -11,8 +11,9 @@ body .bblrow{gap:12px}
 body .bbl{font-size:17px;max-width:302px;line-height:1.4;margin-left:0}
 body .bbl-copy{width:44px;height:44px;min-width:44px}
 body .bbl-copy svg{width:18px;height:18px}
-body .whytoggle{min-height:44px;font-size:14px;margin-top:4px}
-body .card-tag{font-size:12px}
+body .whytoggle{min-height:44px;font-size:13px;margin-top:4px}
+body .card-tag{font-size:12.5px}
+body .bridgelabel{font-size:13px;letter-spacing:.04em;margin-top:14px}
 body .card-meta{font-size:12px}
 body .qr-grid{grid-template-columns:1fr}
 body .subtab{min-height:44px}
@@ -46,3 +47,60 @@ button:focus-visible,select:focus-visible,.fk:focus-visible{outline:3px solid va
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;scroll-behavior:auto!important;transition:none!important}}
 .vartabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+/* Texto que o SDR troca antes de enviar */
+.bbl .ph{background:#FFE58A;color:#3A2A00;border-radius:4px;padding:0 3px;font-weight:600}
+/* Balão já copiado nesta conversa */
+.bbl-copy.sent{border-color:var(--good);color:var(--good)}
+.bbl-copy.sent .ic-copy{display:none}.bbl-copy.sent .ic-check{display:block}
+.bblrow.sent .bbl{opacity:.55}
+/* Separador entre etapas e rotas nas sub-abas */
+.subtabs{align-items:center}
+.subtab-sep{font-size:12.5px;color:var(--muted);padding:0 2px 0 8px}
+.subtab-sep.break{flex-basis:100%;padding:6px 0 0 2px}
+.route-buttons{display:grid;gap:8px;margin-top:8px}
+.route-buttons .next-step{margin:0}
+/* Ferramentas: busca, nova conversa, último copiado */
+.mobile-tools{display:none}
+.side-tools{margin-top:24px;padding-top:20px;border-top:1px solid var(--border)}
+.tool-search{position:relative}
+.tool-search input{width:100%;min-height:44px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--panel);color:var(--text);font:inherit;font-size:16px}
+.search-results:empty{display:none}
+.search-results{margin-top:8px;display:grid;gap:6px;max-height:60vh;overflow:auto}
+.side-tools .search-results{position:absolute;left:0;top:100%;width:420px;z-index:30;background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:8px;box-shadow:0 8px 30px #0003}
+.search-hit{display:grid;gap:2px;text-align:left;width:100%;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--panel2);color:var(--text);font:inherit;cursor:pointer}
+.search-hit:hover{border-color:var(--accent)}
+.hit-where{font-size:12.5px;color:var(--muted)}
+.hit-label{font-weight:700;font-size:14px}
+.hit-text{font-size:14px;color:var(--muted)}
+.search-empty{font-size:14px;color:var(--muted);padding:8px 4px}
+.tool-buttons{display:grid;gap:8px;margin-top:10px}
+.mobile-tools .tool-buttons{grid-template-columns:1fr 1fr}
+.tool-btn{min-height:44px;padding:10px 12px;border:1px solid var(--border);border-radius:10px;background:var(--panel);color:var(--text);font:inherit;font-size:14px;cursor:pointer;text-align:left}
+.mobile-tools .tool-btn{text-align:center}
+.tool-btn:hover{border-color:var(--accent)}
+.tool-btn[hidden]{display:none}
+/* Respostas rápidas: índice e grupos */
+.qr-index{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 24px;padding:16px;border:1px solid var(--border);border-radius:12px;background:var(--panel)}
+.qr-index-group{display:grid;gap:4px;align-content:start}
+.qr-index-title{font-weight:700;font-size:14px;margin-bottom:4px}
+.qr-link{text-align:left;background:none;border:0;padding:6px 0;color:var(--accent);font:inherit;font-size:14px;cursor:pointer;line-height:1.35}
+.qr-link:hover{text-decoration:underline}
+.qr-group{font-size:18px;margin:28px 0 12px}
+.inline-link{background:none;border:0;padding:0;color:var(--accent);font:inherit;text-decoration:underline;cursor:pointer}
+/* Como usar, rodapé, destaque ao chegar num card */
+.howto{margin-top:14px;padding:12px 16px;border:1px solid var(--border);border-radius:12px;background:var(--panel);font-size:14.5px;color:var(--text);max-width:60ch}
+.howto ul{margin:6px 0 0;padding-left:18px}
+.howto li{margin:2px 0}
+.app-foot{margin-top:40px;font-size:13px;color:var(--muted)}
+@keyframes flash{0%{box-shadow:0 0 0 3px var(--accent)}100%{box-shadow:0 0 0 0 transparent}}
+.flash{animation:flash 1.6s ease-out}
+/* Respostas: uma de cada vez */
+.qr-select{display:none}
+.qr-all{display:block;margin:0 0 16px}
+.qr-all[hidden]{display:none}
+.qr-single .qr:not(.qr-picked),.qr-single .qr-group,.qr-single .panel-sub{display:none}
+.qr-single .qr-index{margin-bottom:12px}
+.qr-back{display:none}
+.qr-single .qr-back{display:block;margin-top:14px}
+.qr-link.active{color:var(--text);font-weight:700}
+@media(max-width:767px){.qr-index{display:none}.qr-select{display:block}.side-tools{display:none}.mobile-tools{display:block;margin-bottom:16px}.qr-index{grid-template-columns:1fr}.subtab-sep{display:none}}

@@ -1,7 +1,7 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Playbook SDR v2 — Direct Mendes</title>
+<title>Playbook SDR · Direct Mendes</title>
 <meta name="color-scheme" content="dark light">
 <meta name="theme-color" content="#0E1217">
 <meta name="apple-mobile-web-app-capable" content="yes">
@@ -25,11 +25,11 @@
     :root{
       --bg:#EEF1F5; --panel:#FFFFFF; --panel2:#F4F6F9; --border:#D7DDE5;
       --text:#141D27; --muted:#54626F; --faint:#8593A0;
-      --accent:#B26E12; --accent-soft:rgba(178,110,18,.10); --accent-ink:#fff;
-      --good:#128A62; --good-soft:rgba(18,138,98,.10); --good-ink:#fff;
+      --accent:#96590C; --accent-soft:rgba(150,89,12,.10); --accent-ink:#fff;
+      --good:#0F7A56; --good-soft:rgba(15,122,86,.10); --good-ink:#fff;
       --crit:#C43C2B; --crit-soft:rgba(196,60,43,.09);
       --a:#3C64D2; --a-soft:rgba(60,100,210,.09); --a-bd:#3C64D2;
-      --b:#B26E12; --b-soft:rgba(178,110,18,.10); --b-bd:#B26E12;
+      --b:#96590C; --b-soft:rgba(150,89,12,.10); --b-bd:#96590C;
     }
   }
   :root[data-theme="dark"]{
@@ -44,11 +44,11 @@
   :root[data-theme="light"]{
     --bg:#EEF1F5; --panel:#FFFFFF; --panel2:#F4F6F9; --border:#D7DDE5;
     --text:#141D27; --muted:#54626F; --faint:#8593A0;
-    --accent:#B26E12; --accent-soft:rgba(178,110,18,.10); --accent-ink:#fff;
-    --good:#128A62; --good-soft:rgba(18,138,98,.10); --good-ink:#fff;
+    --accent:#96590C; --accent-soft:rgba(150,89,12,.10); --accent-ink:#fff;
+    --good:#0F7A56; --good-soft:rgba(15,122,86,.10); --good-ink:#fff;
     --crit:#C43C2B; --crit-soft:rgba(196,60,43,.09);
     --a:#3C64D2; --a-soft:rgba(60,100,210,.09); --a-bd:#3C64D2;
-    --b:#B26E12; --b-soft:rgba(178,110,18,.10); --b-bd:#B26E12;
+    --b:#96590C; --b-soft:rgba(150,89,12,.10); --b-bd:#96590C;
   }
   *{box-sizing:border-box;}
   html,body{margin:0;}
@@ -169,12 +169,12 @@
 </head><body>
 
 <div class="topbar">
-  <div class="brand">Playbook SDR v2 · Direct Mendes</div>
+  <div class="brand">Playbook SDR · Direct Mendes</div>
   <nav class="tabs" id="mainTabs">
     <button class="tab active" data-tab="abertura">Abertura</button>
     <button class="tab" data-tab="trilhaA">Trilha A</button>
     <button class="tab" data-tab="trilhaB">Trilha B</button>
-    <button class="tab" data-tab="rapidas">Respostas Rápidas</button>
+    <button class="tab" data-tab="rapidas">Respostas</button>
     <button class="tab" data-tab="regras">Regras</button>
   </nav>
 </div>
@@ -184,9 +184,10 @@
   <!-- ===================== ABERTURA ===================== -->
   <section class="panel active" id="panel-abertura">
     <div class="panel-head">
-      <div class="panel-eyebrow">Fases 1 e 2 · tronco comum</div>
+      <div class="panel-eyebrow">Toda conversa começa aqui</div>
       <div class="panel-title">Abertura e triagem</div>
-      <div class="panel-sub">Toda conversa nova começa aqui. Use uma das 3 variações da abertura para seguidor e registre qual usou. A resposta define a trilha.</div>
+      <div class="panel-sub">Use uma das 3 variações da abertura para seguidor e registre qual usou. A resposta define a trilha.</div>
+      <div class="howto"><b>Como usar</b><ul><li>Copie um balão por vez e cole no Instagram na mesma ordem.</li><li>Texto entre colchetes, como [nome], você troca antes de enviar.</li><li>O "Por quê" é só pra você, não vai pro lead. Lead novo, toque em "Nova conversa".</li></ul></div>
     </div>
 
     <div class="card">
@@ -290,15 +291,15 @@
   <!-- ===================== TRILHA A ===================== -->
   <section class="panel" id="panel-trilhaA">
     <div class="panel-head">
-      <div class="panel-eyebrow" style="color:var(--a)">Trilha A · foco: direção + segurança</div>
-      <div class="panel-title">Perfil A — "Quero entrar"</div>
+      <div class="panel-eyebrow" style="color:var(--a)">Iniciante · foco em direção e segurança</div>
+      <div class="panel-title">Trilha A · "Quero entrar"</div>
       <div class="panel-sub">Duas sub-trilhas: nunca atuou (iniciante puro) e já atuou no passado (voltou frustrado). Escolha pela resposta da A0.</div>
     </div>
 
     <div class="subtabs" id="subtabsA">
       <button class="subtab active" data-sub="a0">A0 · Sub-triagem</button>
-      <button class="subtab" data-sub="anovo">Nunca atuou</button>
-      <button class="subtab" data-sub="aretorno">Já atuou no passado</button>
+      <button class="subtab" data-sub="anovo">A · Nunca atuou</button>
+      <button class="subtab" data-sub="aretorno">AR · Já atuou antes</button>
     </div>
 
     <div class="subpanel active" id="sub-a0">
@@ -475,15 +476,22 @@
         <div class="steplabel"><span class="card-tag">A8 · captura do telefone</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Fechado! Me passa seu número, que perto da call meu sócio cria um grupo e te manda o link por lá." title="Copiar">
+            <button class="bbl-copy" data-copy="Fechado! Me passa seu número, que já crio um grupo." title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Fechado! Me passa seu número, que perto da call meu sócio cria um grupo e te manda o link por lá.</div>
+            <div class="bbl">Fechado! Me passa seu número, que já crio um grupo.</div>
+          </div>
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="Meu sócio te manda o link da call por lá no horário." title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">Meu sócio te manda o link da call por lá no horário.</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> O número entra como parte do próximo passo, com o grupo e o link da call. O horário é enviado manualmente depois. Depois do sim, registre no CRM o resumo com as palavras do lead (o problema e o que ele quer) para o sócio já chegar na call com a dor dele.</div>
+        <div class="whybody hidden"><b>Por quê:</b> O número entra como parte do próximo passo: você cria o grupo na hora, assim que o lead passar o número, e o sócio manda o link por lá no horário da call. O horário é enviado manualmente depois. Depois do sim, registre no CRM o resumo com as palavras do lead (o problema e o que ele quer) para o sócio já chegar na call com a dor dele.</div>
       </div>
     </div>
 
@@ -644,15 +652,22 @@
         <div class="steplabel"><span class="card-tag">AR8 · captura do telefone</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Fechado! Me passa seu número, que perto da call meu sócio cria um grupo e te manda o link por lá." title="Copiar">
+            <button class="bbl-copy" data-copy="Fechado! Me passa seu número, que já crio um grupo." title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Fechado! Me passa seu número, que perto da call meu sócio cria um grupo e te manda o link por lá.</div>
+            <div class="bbl">Fechado! Me passa seu número, que já crio um grupo.</div>
+          </div>
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="Meu sócio te manda o link da call por lá no horário." title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">Meu sócio te manda o link da call por lá no horário.</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> O número entra como parte do próximo passo, com o grupo e o link da call. O horário é enviado manualmente depois. Depois do sim, registre no CRM o resumo com as palavras do lead (o problema e o que ele quer) para o sócio já chegar na call com a dor dele.</div>
+        <div class="whybody hidden"><b>Por quê:</b> O número entra como parte do próximo passo: você cria o grupo na hora, assim que o lead passar o número, e o sócio manda o link por lá no horário da call. O horário é enviado manualmente depois. Depois do sim, registre no CRM o resumo com as palavras do lead (o problema e o que ele quer) para o sócio já chegar na call com a dor dele.</div>
       </div>
     </div>
   </section>
@@ -660,8 +675,8 @@
   <!-- ===================== TRILHA B ===================== -->
   <section class="panel" id="panel-trilhaB">
     <div class="panel-head">
-      <div class="panel-eyebrow" style="color:var(--b)">Trilha B · diagnóstico e escala</div>
-      <div class="panel-title">Perfil B — "Já atuo"</div>
+      <div class="panel-eyebrow" style="color:var(--b)">Já tem operação · diagnóstico e escala</div>
+      <div class="panel-title">Trilha B · "Já atuo"</div>
       <div class="panel-sub">Já tem operação. Escolha a sub-área depois da resposta ao B0.</div>
     </div>
 
@@ -672,7 +687,7 @@
       <button class="subtab" data-sub="b3">B3 · Serviço/Tráfego</button>
       <button class="subtab" data-sub="b4">B4 · Investimentos</button>
       <button class="subtab" data-sub="b5">B5 · Afiliado</button>
-      <button class="subtab" data-sub="bf">Fechamento (B6→B9)</button>
+      <button class="subtab" data-sub="bf">Fechamento · B6 a B11</button>
     </div>
 
     <div class="subpanel active" id="sub-b0">
@@ -680,15 +695,15 @@
         <div class="steplabel"><span class="card-tag">B0 · sub-triagem</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Boa demais! E hoje você trabalha com o quê exatamente no digital?" title="Copiar">
+            <button class="bbl-copy" data-copy="Boa demais! E você trabalha com o quê no digital?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Boa demais! E hoje você trabalha com o quê exatamente no digital?</div>
+            <div class="bbl">Boa demais! E você trabalha com o quê no digital?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> "Já atuo" não significa que a pessoa já trabalha com drop. Escolha a rota pela resposta: drop ou marketplace (ML, Shopee) vai para B1, infoproduto para B2, serviço ou tráfego para B3, investimento para B4 e afiliado para B5. Se ele já contou área, mercado e dor, não repita: pule para a pergunta que falta. Se ele atua mas parou, use a Trilha A, "Já atuou no passado". Se não encaixar em nenhuma rota, faça a pergunta de dor do B1 e pule a ponte.</div>
+        <div class="whybody hidden"><b>Por quê:</b> "Já atuo" não significa que a pessoa já trabalha com drop. Escolha a rota pela resposta: drop ou marketplace (ML, Shopee) vai para B1, infoproduto para B2, serviço ou tráfego para B3, investimento para B4 e afiliado para B5. Se ele já contou o serviço, o mercado ou a dor, não repita: pule para a pergunta que falta (ex. "sou gestor de tráfego" vai direto para a dor do B3). Se ele atua mas parou, use a Trilha A, "Já atuou no passado". Se não encaixar em nenhuma rota, faça a pergunta de dor do B1 e pule a ponte.</div>
       </div>
       <div class="areabars">
         <div class="ab"><span class="nm">Dropshipping</span><span class="tr"><span class="fl" style="width:100%"></span></span><span class="pc">70%</span></div>
@@ -703,48 +718,50 @@
         <div class="steplabel"><span class="card-tag">B1.1 · mercado atual</span><span class="card-meta">70% de quem já atua · lead ideal</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Show! Hoje você vende mais no Brasil, LATAM, EUA ou Europa?" title="Copiar">
+            <button class="bbl-copy" data-copy="Show! E você vende mais pra onde? Brasil, LATAM, EUA ou Europa?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Show! Hoje você vende mais no Brasil, LATAM, EUA ou Europa?</div>
+            <div class="bbl">Show! E você vende mais pra onde? Brasil, LATAM, EUA ou Europa?</div>
           </div>
         </div>
+        <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
+        <div class="whybody hidden"><b>Por quê:</b> Pule se ele já disse o mercado no B0 (ex. "tenho loja aqui no Brasil"). Como o B1.2 é do mesmo assunto, os dois podem ir juntos no mesmo turno.</div>
       </div>
       <div class="card">
         <div class="steplabel"><span class="card-tag">B1.2 · ritmo de venda</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="E hoje você vende com frequência ou ainda tá validando?" title="Copiar">
+            <button class="bbl-copy" data-copy="E já vende com frequência ou ainda tá validando?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">E hoje você vende com frequência ou ainda tá validando?</div>
+            <div class="bbl">E já vende com frequência ou ainda tá validando?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Substitui a pergunta de faturamento: a skill do SDR proíbe perguntar quanto o lead fatura ou ganha. O ritmo de venda (com frequência ou validando) já separa quem tem tração de quem não tem.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Substitui a pergunta de faturamento: a skill do SDR proíbe perguntar quanto o lead fatura ou ganha. O ritmo de venda já separa quem tem tração de quem não tem.</div>
       </div>
       <div class="card">
         <div class="steplabel"><span class="card-tag">B1 · BR / marketplace</span></div>
         <div class="bridgelabel">Diagnóstico</div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="E o que tá segurando a loja de crescer mais? Produto, tráfego ou margem?" title="Copiar">
+            <button class="bbl-copy" data-copy="E o que tá segurando a loja de crescer mais?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">E o que tá segurando a loja de crescer mais? Produto, tráfego ou margem?</div>
+            <div class="bbl">E o que tá segurando a loja de crescer mais?</div>
           </div>
         </div>
         <div class="bridgelabel">Depois da resposta · validar o problema</div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Como assim? Me dá um exemplo do que acontece" title="Copiar">
+            <button class="bbl-copy" data-copy="Me dá um exemplo do que acontece com [o que ele citou]?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Como assim? Me dá um exemplo do que acontece</div>
+            <div class="bbl">Me dá um exemplo do que acontece com [o que ele citou]?</div>
           </div>
         </div>
         <div class="bridgelabel">Ponte para o global, depois da resposta</div>
@@ -757,11 +774,11 @@
             <div class="bbl">Saquei.</div>
           </div>
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="No global o cliente paga antes de você enviar o produto." title="Copiar">
+            <button class="bbl-copy" data-copy="Lá fora o ticket é maior, sobra mais margem pro anúncio." title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">No global o cliente paga antes de você enviar o produto.</div>
+            <div class="bbl">Lá fora o ticket é maior, sobra mais margem pro anúncio.</div>
           </div>
           <div class="bblrow">
             <button class="bbl-copy" data-copy="E você recebe em dólar ou euro. Já pensou em vender pra fora?" title="Copiar">
@@ -777,21 +794,21 @@
         <div class="bridgelabel">Diagnóstico</div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="E como tá a operação hoje, o que mais te trava?" title="Copiar">
+            <button class="bbl-copy" data-copy="E como tá a operação, o que mais te trava?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">E como tá a operação hoje, o que mais te trava?</div>
+            <div class="bbl">E como tá a operação, o que mais te trava?</div>
           </div>
         </div>
         <div class="bridgelabel">Depois da resposta · validar o problema</div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Como assim? Me dá um exemplo do que acontece" title="Copiar">
+            <button class="bbl-copy" data-copy="Me dá um exemplo do que acontece com [o que ele citou]?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Como assim? Me dá um exemplo do que acontece</div>
+            <div class="bbl">Me dá um exemplo do que acontece com [o que ele citou]?</div>
           </div>
         </div>
       </div>
@@ -800,21 +817,21 @@
         <div class="bridgelabel">Diagnóstico de tração</div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Saquei. E o que você acha que tá travando? Produto, tráfego ou funil?" title="Copiar">
+            <button class="bbl-copy" data-copy="Saquei. E o que você acha que tá travando?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Saquei. E o que você acha que tá travando? Produto, tráfego ou funil?</div>
+            <div class="bbl">Saquei. E o que você acha que tá travando?</div>
           </div>
         </div>
         <div class="bridgelabel">Depois da resposta · validar o problema</div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Como assim? Me dá um exemplo do que acontece" title="Copiar">
+            <button class="bbl-copy" data-copy="Me dá um exemplo do que acontece com [o que ele citou]?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Como assim? Me dá um exemplo do que acontece</div>
+            <div class="bbl">Me dá um exemplo do que acontece com [o que ele citou]?</div>
           </div>
         </div>
       </div>
@@ -840,15 +857,15 @@
         <div class="bridgelabel">Depois da resposta · validar o problema</div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Como assim? Me dá um exemplo do que acontece" title="Copiar">
+            <button class="bbl-copy" data-copy="Me dá um exemplo do que acontece com [o que ele citou]?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Como assim? Me dá um exemplo do que acontece</div>
+            <div class="bbl">Me dá um exemplo do que acontece com [o que ele citou]?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Quem já faz drop costuma ser um lead quente. Depois de entender o mercado (B1.1) e o ritmo de venda (B1.2), siga uma rota: BR e marketplace pedem um diagnóstico de crescimento; LATAM contra-entrega pede entender a operação, sem comparar com o global e sem perguntar se ele quer migrar (lead de Latam é aceito); global ainda validando pede diagnóstico de tração; global vendendo com frequência pede diagnóstico de escala. Em todas, o diagnóstico é a 1ª pergunta do Problema e o "Como assim?" é a 2ª e última: não cave mais que isso. Espere a resposta antes da ponte ou da caixa. Só BR e marketplace têm ponte para o global.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Quem já faz drop costuma ser um lead quente. Depois do mercado (B1.1) e do ritmo de venda (B1.2), siga uma rota: BR e marketplace pedem diagnóstico de crescimento; LATAM contra-entrega pede entender a operação, sem comparar com o global e sem perguntar se ele quer migrar (lead de Latam é aceito); global ainda validando pede diagnóstico de tração; global vendendo com frequência pede diagnóstico de escala. O diagnóstico é aberto, sem opções prontas, para ele nomear o problema; o exemplo é a 2ª e última pergunta. Só BR e marketplace têm ponte: o argumento é ticket maior e moeda forte, que conversa com quem reclama de tráfego caro ou margem apertada (no Brasil o cliente também paga antes, então "paga antes" não diferencia nada). Depois da ponte, use "Reação à ponte" no Fechamento. LATAM e global vão direto para "Objetivo".</div>
       </div>
     </div>
 
@@ -857,79 +874,82 @@
         <div class="steplabel"><span class="card-tag">B2 · nível</span><span class="card-meta">24% de quem já atua</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Boa, então você já manja de vender no digital." title="Copiar">
+            <button class="bbl-copy" data-copy="Show! E é produto seu, tipo curso, ou você trabalha mais com conteúdo?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Boa, então você já manja de vender no digital.</div>
-          </div>
-          <div class="bblrow">
-            <button class="bbl-copy" data-copy="E hoje já vende com frequência ou ainda tá validando?" title="Copiar">
-              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
-              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            </button>
-            <div class="bbl">E hoje já vende com frequência ou ainda tá validando?</div>
+            <div class="bbl">Show! E é produto seu, tipo curso, ou você trabalha mais com conteúdo?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Mede o nível do lead sem repetir o que ele já disse no B0. Quem vende com frequência chega mais perto do drop do que quem ainda valida.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Mostra se ele vende produto próprio ou vive de conteúdo, sem elogiar nem repetir o que ele disse no B0. Se disser que é afiliado, vá para o B5.</div>
       </div>
       <div class="card">
         <div class="steplabel"><span class="card-tag">B2 · dor</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="E o que mais pesa hoje na operação?" title="Copiar">
+            <button class="bbl-copy" data-copy="E o que mais pesa hoje no teu negócio?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">E o que mais pesa hoje na operação?</div>
+            <div class="bbl">E o que mais pesa hoje no teu negócio?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Pergunta aberta, sem opções prontas: o lead conta com as próprias palavras o que pesa. É a 1ª pergunta do Problema.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Pergunta aberta, sem opções prontas: o lead conta com as próprias palavras o que pesa. É a 1ª pergunta do Problema. "Negócio" em vez de "operação", que é palavra de drop.</div>
       </div>
       <div class="card">
         <div class="steplabel"><span class="card-tag">B2 · validar o problema</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Como assim? Me dá um exemplo do que acontece" title="Copiar">
+            <button class="bbl-copy" data-copy="Me dá um exemplo do que acontece com [o que ele citou]?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Como assim? Me dá um exemplo do que acontece</div>
+            <div class="bbl">Me dá um exemplo do que acontece com [o que ele citou]?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Segunda e última pergunta do Problema: a dor foi a primeira, e o teto são 2 (a skill do SDR usa esse limite). Transforma o que ele disse em exemplo concreto, com as palavras dele. Se a resposta à dor já trouxe um exemplo, pule. Depois dela, não cave mais: confira o quadro "Problema validado?" no Fechamento e siga.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Segunda e última pergunta do Problema: a dor foi a primeira, e o teto são 2. Troque o colchete pela palavra dele (ex. "com o tráfego", "com os lançamentos"): espelhar mostra que você entendeu, enquanto "como assim?" soa como se não tivesse entendido. Se a resposta à dor já trouxe exemplo ou número, pule. Depois dela, não cave mais: confira o quadro "Problema validado?" no Fechamento.</div>
       </div>
       <div class="card">
         <div class="steplabel"><span class="card-tag">B2 · ponte</span></div>
         <div class="bridgelabel">Ponte para o global</div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Você já entende de venda. Dá pra levar isso pro produto físico." title="Copiar">
+            <button class="bbl-copy" data-copy="No drop global a venda é de produto físico, todo dia." title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Você já entende de venda. Dá pra levar isso pro produto físico.</div>
+            <div class="bbl">No drop global a venda é de produto físico, todo dia.</div>
           </div>
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="No drop, não precisa esperar lançamento pra vender." title="Copiar">
+            <button class="bbl-copy" data-copy="E você recebe em dólar ou euro. Já chegou a olhar esse mercado?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">No drop, não precisa esperar lançamento pra vender.</div>
+            <div class="bbl">E você recebe em dólar ou euro. Já chegou a olhar esse mercado?</div>
+          </div>
+        </div>
+        <div class="bridgelabel">Variante, se a dor for lançamento ou algoritmo</div>
+        <div class="chatframe">
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="No drop global a venda é todo dia, sem depender de lançamento." title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">No drop global a venda é todo dia, sem depender de lançamento.</div>
           </div>
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Já chegou a olhar esse mercado?" title="Copiar">
+            <button class="bbl-copy" data-copy="E você recebe em dólar ou euro. Já chegou a olhar esse mercado?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Já chegou a olhar esse mercado?</div>
+            <div class="bbl">E você recebe em dólar ou euro. Já chegou a olhar esse mercado?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Ele já entende de venda. A ponte leva essa experiência para produto físico e mostra uma diferença prática: não precisa esperar lançamento para vender. Adapte a ponte à dor que ele acabou de contar, se a frase não combinar com ela.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Mostra uma diferença prática do drop, sem elogio ("você já entende de venda") e sem supor que ele faz lançamento. Use a variante só se ele citou lançamento ou algoritmo na dor. Depois, use "Reação à ponte" no Fechamento.</div>
       </div>
     </div>
 
@@ -938,25 +958,25 @@
         <div class="steplabel"><span class="card-tag">B3 · nível</span><span class="card-meta">12% de quem já atua</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Show! E qual serviço você presta hoje? Tráfego, design ou outro?" title="Copiar">
+            <button class="bbl-copy" data-copy="Show! E qual serviço você presta? Tráfego, design ou outro?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Show! E qual serviço você presta hoje? Tráfego, design ou outro?</div>
+            <div class="bbl">Show! E qual serviço você presta? Tráfego, design ou outro?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Mostra qual serviço ele presta, pra ajustar a ponte. O lead já disse no B0 que presta serviço, então não pergunte isso de novo.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Pule se ele já disse o serviço no B0. É o caso mais comum: "sou gestor de tráfego" vai direto para a dor.</div>
       </div>
       <div class="card">
         <div class="steplabel"><span class="card-tag">B3 · dor</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="E o que mais cansa hoje nesse trabalho?" title="Copiar">
+            <button class="bbl-copy" data-copy="E o que mais cansa nesse trabalho?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">E o que mais cansa hoje nesse trabalho?</div>
+            <div class="bbl">E o que mais cansa nesse trabalho?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
@@ -966,33 +986,50 @@
         <div class="steplabel"><span class="card-tag">B3 · validar o problema</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Como assim? Me dá um exemplo do que acontece" title="Copiar">
+            <button class="bbl-copy" data-copy="Me dá um exemplo do que acontece com [o que ele citou]?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Como assim? Me dá um exemplo do que acontece</div>
+            <div class="bbl">Me dá um exemplo do que acontece com [o que ele citou]?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Segunda e última pergunta do Problema: a dor foi a primeira, e o teto são 2 (a skill do SDR usa esse limite). Transforma o que ele disse em exemplo concreto, com as palavras dele. Se a resposta à dor já trouxe um exemplo, pule. Depois dela, não cave mais: confira o quadro "Problema validado?" no Fechamento e siga.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Segunda e última pergunta do Problema: a dor foi a primeira, e o teto são 2. Troque o colchete pela palavra dele (ex. "com o tráfego", "com os lançamentos"): espelhar mostra que você entendeu, enquanto "como assim?" soa como se não tivesse entendido. Se a resposta à dor já trouxe exemplo ou número, pule. Depois dela, não cave mais: confira o quadro "Problema validado?" no Fechamento.</div>
       </div>
       <div class="card">
         <div class="steplabel"><span class="card-tag">B3 · ponte</span></div>
-        <div class="bridgelabel">Ponte para o global</div>
+        <div class="bridgelabel">Ponte, se ele roda tráfego</div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Você já tem experiência no digital." title="Copiar">
+            <button class="bbl-copy" data-copy="No drop o anúncio é o que faz a loja vender." title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Você já tem experiência no digital.</div>
+            <div class="bbl">No drop o anúncio é o que faz a loja vender.</div>
           </div>
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="No drop dá pra usar isso numa operação sua." title="Copiar">
+            <button class="bbl-copy" data-copy="Você já roda pros clientes, dá pra rodar pra uma loja sua." title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">No drop dá pra usar isso numa operação sua.</div>
+            <div class="bbl">Você já roda pros clientes, dá pra rodar pra uma loja sua.</div>
+          </div>
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="Já pensou nisso?" title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">Já pensou nisso?</div>
+          </div>
+        </div>
+        <div class="bridgelabel">Ponte, outros serviços</div>
+        <div class="chatframe">
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="No drop dá pra montar uma operação sua." title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">No drop dá pra montar uma operação sua.</div>
           </div>
           <div class="bblrow">
             <button class="bbl-copy" data-copy="Sem depender de um cliente por vez. Já pensou nisso?" title="Copiar">
@@ -1003,7 +1040,7 @@
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Quem presta serviço já tem experiência no digital. A ponte mostra como usar isso numa operação própria, sem assumir que ele quer deixar os clientes. Adapte a ponte à dor que ele acabou de contar, se a frase não combinar com ela.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Quem roda tráfego já domina a parte que mais pesa no drop: a ponte usa isso como fato, sem elogio. Para os outros serviços, a ponte é a operação própria, sem assumir que ele quer largar os clientes. Depois, use "Reação à ponte" no Fechamento.</div>
       </div>
     </div>
 
@@ -1012,18 +1049,19 @@
         <div class="steplabel"><span class="card-tag">B4 · nível</span><span class="card-meta">26% de quem já atua</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Você busca só rentabilizar seu capital ou ter um negócio próprio?" title="Copiar">
+            <button class="bbl-copy" data-copy="Show! E a ideia é fazer o capital render ou ter um negócio próprio?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Você busca só rentabilizar seu capital ou ter um negócio próprio?</div>
+            <div class="bbl">Show! E a ideia é fazer o capital render ou ter um negócio próprio?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Mostra se ele quer rentabilizar o capital ou construir um negócio próprio.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Mostra o que ele quer com o dinheiro. Sem o "só rentabilizar", que soava como julgamento.</div>
       </div>
       <div class="card">
         <div class="steplabel"><span class="card-tag">B4 · dor</span></div>
+        <div class="bridgelabel">Se ele quer fazer o capital render</div>
         <div class="chatframe">
           <div class="bblrow">
             <button class="bbl-copy" data-copy="E o que mais te incomoda hoje nesse investimento?" title="Copiar">
@@ -1033,51 +1071,54 @@
             <div class="bbl">E o que mais te incomoda hoje nesse investimento?</div>
           </div>
         </div>
+        <div class="bridgelabel">Se ele quer um negócio próprio</div>
+        <div class="chatframe">
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="E o que te fez pensar em ter um negócio próprio?" title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">E o que te fez pensar em ter um negócio próprio?</div>
+          </div>
+        </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Pergunta aberta, sem opções prontas: o lead conta com as próprias palavras o que pesa. É a 1ª pergunta do Problema.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Pergunta aberta, sem opções prontas: o lead conta com as próprias palavras o que pesa. É a 1ª pergunta do Problema. Escolha pela resposta do nível: quem quer negócio próprio não deve ser puxado de volta para o investimento.</div>
       </div>
       <div class="card">
         <div class="steplabel"><span class="card-tag">B4 · validar o problema</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Como assim? Me dá um exemplo do que acontece" title="Copiar">
+            <button class="bbl-copy" data-copy="Me dá um exemplo do que acontece com [o que ele citou]?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Como assim? Me dá um exemplo do que acontece</div>
+            <div class="bbl">Me dá um exemplo do que acontece com [o que ele citou]?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Segunda e última pergunta do Problema: a dor foi a primeira, e o teto são 2 (a skill do SDR usa esse limite). Transforma o que ele disse em exemplo concreto, com as palavras dele. Se a resposta à dor já trouxe um exemplo, pule. Depois dela, não cave mais: confira o quadro "Problema validado?" no Fechamento e siga.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Segunda e última pergunta do Problema: a dor foi a primeira, e o teto são 2. Troque o colchete pela palavra dele (ex. "com o tráfego", "com os lançamentos"): espelhar mostra que você entendeu, enquanto "como assim?" soa como se não tivesse entendido. Se a resposta à dor já trouxe exemplo ou número, pule. Depois dela, não cave mais: confira o quadro "Problema validado?" no Fechamento.</div>
       </div>
       <div class="card">
         <div class="steplabel"><span class="card-tag">B4 · ponte</span></div>
         <div class="bridgelabel">Ponte para o global</div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="No drop você escolhe produto, oferta e tráfego." title="Copiar">
+            <button class="bbl-copy" data-copy="No drop é você que escolhe produto, preço e anúncio." title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">No drop você escolhe produto, oferta e tráfego.</div>
+            <div class="bbl">No drop é você que escolhe produto, preço e anúncio.</div>
           </div>
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Assim dá pra testar e ajustar a operação." title="Copiar">
+            <button class="bbl-copy" data-copy="Não fica na mão do mercado. Já pensou em usar parte do capital numa loja sua?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Assim dá pra testar e ajustar a operação.</div>
-          </div>
-          <div class="bblrow">
-            <button class="bbl-copy" data-copy="Já pensou em usar parte do capital numa operação própria?" title="Copiar">
-              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
-              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            </button>
-            <div class="bbl">Já pensou em usar parte do capital numa operação própria?</div>
+            <div class="bbl">Não fica na mão do mercado. Já pensou em usar parte do capital numa loja sua?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Esse perfil pensa em retorno sobre o capital. A ponte mostra o que ele pode decidir dentro de uma operação de drop, sem prometer resultado. Adapte a ponte à dor que ele acabou de contar, se a frase não combinar com ela.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Esse perfil pensa em retorno sobre o capital. A ponte mostra o que ele decide numa operação de drop, sem prometer resultado. Depois, use "Reação à ponte" no Fechamento.</div>
       </div>
     </div>
 
@@ -1114,26 +1155,26 @@
         <div class="steplabel"><span class="card-tag">B5 · validar o problema</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Como assim? Me dá um exemplo do que acontece" title="Copiar">
+            <button class="bbl-copy" data-copy="Me dá um exemplo do que acontece com [o que ele citou]?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Como assim? Me dá um exemplo do que acontece</div>
+            <div class="bbl">Me dá um exemplo do que acontece com [o que ele citou]?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Segunda e última pergunta do Problema: a dor foi a primeira, e o teto são 2 (a skill do SDR usa esse limite). Transforma o que ele disse em exemplo concreto, com as palavras dele. Se a resposta à dor já trouxe um exemplo, pule. Depois dela, não cave mais: confira o quadro "Problema validado?" no Fechamento e siga.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Segunda e última pergunta do Problema: a dor foi a primeira, e o teto são 2. Troque o colchete pela palavra dele (ex. "com o tráfego", "com os lançamentos"): espelhar mostra que você entendeu, enquanto "como assim?" soa como se não tivesse entendido. Se a resposta à dor já trouxe exemplo ou número, pule. Depois dela, não cave mais: confira o quadro "Problema validado?" no Fechamento.</div>
       </div>
       <div class="card">
         <div class="steplabel"><span class="card-tag">B5 · ponte</span></div>
         <div class="bridgelabel">Ponte para o global</div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Você já sabe gerar venda, que é a parte mais difícil." title="Copiar">
+            <button class="bbl-copy" data-copy="Como afiliado, a maior parte da margem fica com quem vende." title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Você já sabe gerar venda, que é a parte mais difícil.</div>
+            <div class="bbl">Como afiliado, a maior parte da margem fica com quem vende.</div>
           </div>
           <div class="bblrow">
             <button class="bbl-copy" data-copy="No drop o produto e a loja são seus, e a margem fica com você." title="Copiar">
@@ -1151,37 +1192,108 @@
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Ele já sabe gerar venda. A ponte mostra o que falta hoje: produto e loja próprios, com a margem inteira dele em vez de uma comissão. Adapte a ponte à dor que ele acabou de contar, se a frase não combinar com ela.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Começa pelo que falta a ele hoje (a margem), sem elogio. Depois, use "Reação à ponte" no Fechamento.</div>
       </div>
     </div>
 
     <div class="subpanel" id="sub-bf">
       <div class="callout">
-        <b>Problema validado?</b> Confira os 3 antes da caixa:<br>1) dito com as palavras dele, não sugerido por você; 2) tem exemplo real; 3) ele admitiu que é problema ("sim, isso me incomoda"). Faltou algum depois das 2 perguntas? Não cave mais: anote a incerteza e siga para a caixa.
+        <b>Problema validado?</b> Confira os 3 antes da caixa:<br>1) dito com as palavras dele, não sugerido por você; 2) tem exemplo real; 3) ele admitiu que é problema ("sim, isso me incomoda"). Faltou algum depois das 2 perguntas? Não cave mais: anote a incerteza e siga.
       </div>
       <div class="card">
-        <div class="steplabel"><span class="card-tag">B6 · caixa</span></div>
+        <div class="steplabel"><span class="card-tag">B6 · reação à ponte</span></div>
+        <div class="bridgelabel">Se já pensou ou se interessou · siga direto para o B7</div>
+        <div class="bridgelabel">Se nunca pensou ou acha difícil</div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Pra estruturar a operação direito, a gente costuma trabalhar com algo em torno de cinco mil reais" title="Copiar">
+            <button class="bbl-copy" data-copy="Normal, quase todo mundo começa achando isso." title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Pra estruturar a operação direito, a gente costuma trabalhar com algo em torno de cinco mil reais</div>
+            <div class="bbl">Normal, quase todo mundo começa achando isso.</div>
           </div>
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Quanto você tem disponível hoje pra investir?" title="Copiar">
+            <button class="bbl-copy" data-copy="O que te parece mais difícil?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Quanto você tem disponível hoje pra investir?</div>
+            <div class="bbl">O que te parece mais difícil?</div>
+          </div>
+        </div>
+        <div class="bridgelabel">Se não tem interesse</div>
+        <div class="chatframe">
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="Tranquilo, cada um no seu momento." title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">Tranquilo, cada um no seu momento.</div>
+          </div>
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="Se um dia quiser olhar, me chama aqui." title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">Se um dia quiser olhar, me chama aqui.</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Uma etapa só: joga o cinco mil como referência e pergunta quanto o lead tem. A pergunta é aberta de propósito: o lead diz o máximo que tem, em vez de responder só sim ou não. O cinco mil é uma âncora; o mínimo aceito continua sendo cerca de dois a três mil, mas isso não se revela no Direct. Não pergunte renda, salário nem se ele tem outro emprego: dinheiro entra só aqui. Se ele disser que não tem nada, ou que esse dinheiro é a última reserva dele, não pressione: use a Resposta Rápida "Lead diz que não tem caixa". Se tiver menos de dois mil, use "Lead tem menos de 2 mil de caixa". Se tiver dois ou três mil ou mais, siga pro B7. A mentoria varia conforme o caixa, então passe o valor real ao sócio.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Só para quem recebeu ponte (B1 BR e B2 a B5). Antes, a conversa pulava da ponte direto para o dinheiro e a resposta do lead ficava sem retorno. A dificuldade que ele citar vira o ponto concreto do convite. Sem interesse, encerre sem insistir e sem perguntar caixa.</div>
       </div>
       <div class="card">
-        <div class="steplabel"><span class="card-tag">B7 · recapitulação com prioridade</span></div>
+        <div class="steplabel"><span class="card-tag">B7 · objetivo</span></div>
+        <div class="chatframe">
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="Boa. E onde você quer estar daqui uns 6 meses?" title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">Boa. E onde você quer estar daqui uns 6 meses?</div>
+          </div>
+        </div>
+        <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
+        <div class="whybody hidden"><b>Por quê:</b> Dá ao lead a chance de dizer o que quer, com as palavras dele. É daqui que saem o objetivo da recapitulação (B9) e o ponto do convite (B10); sem esta etapa, o SDR inventava o objetivo. Se ele disser um número alto demais, não corrija. Se já disse o que quer antes, pule.</div>
+      </div>
+      <div class="card">
+        <div class="steplabel"><span class="card-tag">B8 · caixa</span></div>
+        <div class="chatframe">
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="Pra montar a operação global direito, a gente costuma trabalhar com uns cinco mil reais" title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">Pra montar a operação global direito, a gente costuma trabalhar com uns cinco mil reais</div>
+          </div>
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="Quanto você tem disponível hoje pra investir nisso?" title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">Quanto você tem disponível hoje pra investir nisso?</div>
+          </div>
+        </div>
+        <div class="bridgelabel">Variante, se ele já vende no global com frequência</div>
+        <div class="chatframe">
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="Pra escalar com estrutura, a gente costuma trabalhar com uns cinco mil reais" title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">Pra escalar com estrutura, a gente costuma trabalhar com uns cinco mil reais</div>
+          </div>
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="Quanto você tem disponível hoje pra investir na escala?" title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">Quanto você tem disponível hoje pra investir na escala?</div>
+          </div>
+        </div>
+        <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
+        <div class="whybody hidden"><b>Por quê:</b> Uma etapa só: joga o cinco mil como referência e pergunta quanto o lead tem. A pergunta é aberta de propósito: o lead diz o máximo que tem, em vez de responder só sim ou não. O cinco mil é uma âncora; o mínimo aceito continua sendo cerca de dois a três mil, mas isso não se revela no Direct. Para quem já vende no global, "montar a operação" soa fora de escala: use a variante. Não pergunte renda, salário nem se ele tem outro emprego: dinheiro entra só aqui. Se ele disser que não tem nada, ou que esse dinheiro é a última reserva dele, não pressione: use a Resposta Rápida "Lead diz que não tem caixa". Se tiver menos de dois mil, use "Lead tem menos de 2 mil de caixa". Se tiver dois ou três mil ou mais, siga pro B9. A mentoria varia conforme o caixa, então passe o valor real ao sócio.</div>
+      </div>
+      <div class="card">
+        <div class="steplabel"><span class="card-tag">B9 · recapitulação com prioridade</span></div>
         <div class="chatframe">
           <div class="bblrow">
             <button class="bbl-copy" data-copy="Só recapitulando pra ver se eu entendi, pelo que você contou [o problema dele e o que ele quer, com as palavras dele] né?" title="Copiar">
@@ -1199,66 +1311,66 @@
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Fecha o raciocínio antes do convite, em dois balões: primeiro o resumo curto, sem números soltos e com as palavras do lead, depois a pergunta de prioridade ligada ao objetivo dele (não o fixo "resolver isso é prioridade?", que soa artificial). Exemplo: "Só recapitulando pra ver se eu entendi, pelo que você contou a loja trava na hora de escalar e agora você quer destravar isso com ajuda né?" / "Destravar a escala da loja é prioridade pra você agora?". Não pergunte custo nem consequência ("quanto isso te custa?"): isso só entra no resumo se o lead já tiver dito. Se ele corrigir ("na verdade..."), ajuste e recapitule de novo antes de convidar. Sem o "sim" e sem a prioridade, não convide. Se ele disser que não é prioridade agora, pergunte uma vez quando seria.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Fecha o raciocínio antes do convite, em dois balões: primeiro o resumo curto, sem números soltos e com as palavras do lead, depois a pergunta de prioridade ligada ao objetivo que ele deu na etapa Objetivo (não o fixo "resolver isso é prioridade?", que soa artificial). Exemplo: "Só recapitulando pra ver se eu entendi, pelo que você contou a loja trava na hora de escalar e você quer chegar em 30 pedidos por dia né?" / "Chegar nos 30 pedidos por dia é prioridade pra você agora?". Não pergunte custo nem consequência ("quanto isso te custa?"): isso só entra no resumo se o lead já tiver dito. Se ele corrigir ("na verdade..."), ajuste e recapitule de novo antes de convidar. Sem o "sim" e sem a prioridade, não convide. Se ele disser que não é prioridade agora, pergunte uma vez quando seria.</div>
       </div>
       <div class="card">
-        <div class="steplabel"><span class="card-tag">B8 · convite</span></div>
+        <div class="steplabel"><span class="card-tag">B10 · convite</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Então vale uma call com meu sócio pra olhar o seu caso" title="Copiar">
+            <button class="bbl-copy" data-copy="Então vale uma call com meu sócio pra ver com você como [o ponto concreto dele]" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Então vale uma call com meu sócio pra olhar o seu caso</div>
+            <div class="bbl">Então vale uma call com meu sócio pra ver com você como [o ponto concreto dele]</div>
           </div>
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="A ideia é ver com você como [o ponto concreto dele]" title="Copiar">
+            <button class="bbl-copy" data-copy="Se fizer sentido, ele também te apresenta a mentoria" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">A ideia é ver com você como [o ponto concreto dele]</div>
+            <div class="bbl">Se fizer sentido, ele também te apresenta a mentoria</div>
           </div>
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Se houver compatibilidade, ele também pode apresentar a mentoria" title="Copiar">
+            <button class="bbl-copy" data-copy="Tem interesse?" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Se houver compatibilidade, ele também pode apresentar a mentoria</div>
-          </div>
-          <div class="bblrow">
-            <button class="bbl-copy" data-copy="Você teria interesse?" title="Copiar">
-              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
-              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-            </button>
-            <div class="bbl">Você teria interesse?</div>
+            <div class="bbl">Tem interesse?</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> Quatro balões, um por linha. Como a recapitulação acabou de ser confirmada, a ponte é só "Então": não repita o problema. A segunda linha cita o ponto concreto do lead, com as palavras dele (nunca "avaliar seu cenário"). Sem prometer resultado, sem dizer que é gratuita, sem preço e sem oferecer dia nem horário. O telefone só vem no B9, depois do sim.</div>
+        <div class="whybody hidden"><b>Por quê:</b> Três balões, o teto do playbook. Como a recapitulação acabou de ser confirmada, a ponte é só "Então": não repita o problema. O primeiro balão cita o ponto concreto do lead, com as palavras dele (nunca "avaliar seu cenário"). Sem prometer resultado, sem dizer que é gratuita, sem preço e sem oferecer dia nem horário. O telefone só vem no B11, depois do sim.</div>
       </div>
       <div class="card g">
-        <div class="steplabel"><span class="card-tag">B9 · captura do telefone</span></div>
+        <div class="steplabel"><span class="card-tag">B11 · captura do telefone</span></div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Fechado! Me passa seu número, que perto da call meu sócio cria um grupo e te manda o link por lá." title="Copiar">
+            <button class="bbl-copy" data-copy="Fechado! Me passa seu número, que já crio um grupo." title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Fechado! Me passa seu número, que perto da call meu sócio cria um grupo e te manda o link por lá.</div>
+            <div class="bbl">Fechado! Me passa seu número, que já crio um grupo.</div>
+          </div>
+          <div class="bblrow">
+            <button class="bbl-copy" data-copy="Meu sócio te manda o link da call por lá no horário." title="Copiar">
+              <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
+              <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+            </button>
+            <div class="bbl">Meu sócio te manda o link da call por lá no horário.</div>
           </div>
         </div>
         <div class="bridgelabel">Depois do sim e do horário confirmado</div>
         <div class="chatframe">
           <div class="bblrow">
-            <button class="bbl-copy" data-copy="Só pra ficar claro: hoje você decide sozinho ou tem sócio? Quer levar ele pra call?" title="Copiar">
+            <button class="bbl-copy" data-copy="E essa decisão é só sua ou tem mais alguém junto? Se tiver, vale trazer pra call" title="Copiar">
               <svg class="ic-copy" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg>
               <svg class="ic-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
             </button>
-            <div class="bbl">Só pra ficar claro: hoje você decide sozinho ou tem sócio? Quer levar ele pra call?</div>
+            <div class="bbl">E essa decisão é só sua ou tem mais alguém junto? Se tiver, vale trazer pra call</div>
           </div>
         </div>
         <button class="whytoggle"><span class="chev">▾</span> Por quê</button>
-        <div class="whybody hidden"><b>Por quê:</b> O número entra como parte do próximo passo, com o grupo e o link da call. O horário é enviado manualmente depois. Depois do sim, registre no CRM o resumo com as palavras do lead (o problema e o que ele quer) para o sócio já chegar na call com a dor dele. Ao combinar o horário, diga sempre "horário de Brasília" e converta para o fuso do lead que mora fora. A pergunta sobre sócio e quem decide só vem depois do convite e do horário confirmado, nunca antes. Se ele for com sócio, o nome dos dois entra no grupo, no CRM e na agenda.</div>
+        <div class="whybody hidden"><b>Por quê:</b> O número entra como parte do próximo passo: você cria o grupo na hora, assim que o lead passar o número, e o sócio manda o link por lá no horário da call. O horário é enviado manualmente depois. Depois do sim, registre no CRM o resumo com as palavras do lead (o problema e o que ele quer) para o sócio já chegar na call com a dor dele. Ao combinar o horário, diga sempre "horário de Brasília" e converta para o fuso do lead que mora fora. A pergunta sobre quem decide só vem depois do convite e do horário confirmado, nunca antes. Ela não usa a palavra "sócio", que na conversa já é o sócio do Mendes. Se ele levar alguém, o nome dos dois entra no grupo, no CRM e na agenda.</div>
       </div>
     </div>
   </section>
@@ -1266,7 +1378,7 @@
   <!-- ===================== RESPOSTAS RÁPIDAS ===================== -->
   <section class="panel" id="panel-rapidas">
     <div class="panel-head">
-      <div class="panel-eyebrow">Extra</div>
+      <div class="panel-eyebrow">Fora do roteiro</div>
       <div class="panel-title">Respostas rápidas</div>
       <div class="panel-sub">Situações fora do fluxo linear do script. Use quando a conversa pedir, não como próximo passo fixo. Pergunta técnica de operação (plataforma, fornecedor, imposto, produto, tráfego) e "vou pensar" depois do convite ficam com o Mendes.</div>
     </div>
@@ -1333,7 +1445,7 @@
       </div>
 
       <div class="qr">
-        <div class="q">Preço junto com quanto investir</div>
+        <div class="q">Lead pergunta o preço e quanto precisa investir</div>
         <div class="chatframe mini">
           <div class="bblrow">
             <button class="bbl-copy" data-copy="Como a mentoria é individual, ela se ajusta ao que você precisa, então o valor muda de pessoa pra pessoa" title="Copiar">
@@ -1570,7 +1682,7 @@
       </div>
 
       <div class="qr wide">
-        <div class="q">Autoridade · jornada do Mendes</div>
+        <div class="q">Lead pergunta quem é o Mendes ou pede credibilidade</div>
         <div class="chatframe mini">
           <div class="bblrow">
             <button class="bbl-copy" data-copy="Eu também já fui CLT, trabalhava de dia e fazia faculdade à noite" title="Copiar">
@@ -1603,8 +1715,8 @@
   <!-- ===================== REGRAS ===================== -->
   <section class="panel" id="panel-regras">
     <div class="panel-head">
-      <div class="panel-eyebrow">Regras de operação</div>
-      <div class="panel-title">O que os dados mostram</div>
+      <div class="panel-eyebrow">O que os dados mostram</div>
+      <div class="panel-title">Regras</div>
     </div>
     <div class="rules4">
       <div class="rc"><div class="n">1h</div><h4>Responda em até uma hora</h4><p>Até uma hora, cerca de 10% passam o telefone. Após três horas, cerca de 2%.</p></div>
@@ -1612,10 +1724,11 @@
       <div class="rc"><div class="n">1×</div><h4>Faça uma pergunta por vez</h4><p>Mantenha o ritmo de conversa e acompanhe o tom do lead.</p></div>
     </div>
     <div class="callout">
-      <b>Telefone:</b> peça o número depois de entender a área, a dor, a verba, de fazer a recapitulação com prioridade e de o lead aceitar o convite. Apresente como próximo passo: <i>"me passa seu número, próximo da call meu sócio cria um grupo e te manda o link da call por lá"</i>. Nas conversas que avançaram, o telefone veio depois de cerca de 26 mensagens suas. Na Trilha B, a pergunta sobre sócio e quem decide vem só depois do sim e do horário confirmado. O resumo do lead, com as palavras dele, vai para o sócio junto com o telefone.
+      <b>Telefone:</b> peça o número depois de entender a área, a dor, a verba, de fazer a recapitulação com prioridade e de o lead aceitar o convite. Apresente como próximo passo: <i>"me passa seu número, que já crio um grupo e meu sócio te manda o link por lá no horário da call"</i>. Nas conversas que avançaram, o telefone veio depois de cerca de 26 mensagens suas. Na Trilha B, a pergunta sobre sócio e quem decide vem só depois do sim e do horário confirmado. O resumo do lead, com as palavras dele, vai para o sócio junto com o telefone.
     </div>
   </section>
 
+  <footer class="app-foot">Atualizado em 09/12/2026</footer>
 </main>
 
 <script>
