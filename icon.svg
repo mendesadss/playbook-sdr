@@ -1,7 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Playbook SDR">
-  <rect width="512" height="512" rx="112" fill="#0E1217"/>
-  <path d="M116 140h280a28 28 0 0 1 28 28v168a28 28 0 0 1-28 28H236l-84 62v-62h-36a28 28 0 0 1-28-28V168a28 28 0 0 1 28-28z" fill="#F2A93B"/>
-  <g fill="#0E1217" font-family="Consolas, 'SF Mono', ui-monospace, monospace" font-weight="700" font-size="104" text-anchor="middle">
-    <text x="266" y="288">SDR</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
+  <rect width="32" height="32" rx="7" fill="#0c0c0a"/>
+  <g fill="none" stroke="#96bf48" stroke-width="2.3" stroke-linecap="round">
+    <circle cx="16" cy="16" r="10.5"/>
+    <ellipse cx="16" cy="16" rx="4.3" ry="10.5"/>
+    <line x1="5.5" y1="16" x2="26.5" y2="16"/>
   </g>
 </svg>

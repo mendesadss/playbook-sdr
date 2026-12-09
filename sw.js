@@ -1,4 +1,4 @@
-const CACHE = "playbook-sdr-v27";
+const CACHE = "playbook-sdr-v28";
 const ASSETS = [
   "./",
   "./index.html",
@@ -8,7 +8,9 @@ const ASSETS = [
   "./icon.svg",
   "./icon-180.png",
   "./icon-192.png",
-  "./icon-512.png"
+  "./icon-512.png",
+  "./fonts/inter-latin-v1.woff2",
+  "./fonts/inter-tight-800-latin-v1.woff2"
 ];
 
 self.addEventListener("install", (event) => {
