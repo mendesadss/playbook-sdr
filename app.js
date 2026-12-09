@@ -178,11 +178,32 @@
     const row=el('div','tool-buttons');
     const nova=el('button','tool-btn','Nova conversa');nova.type='button';nova.addEventListener('click',newConversation);
     const last=el('button','tool-btn','Ir ao último copiado');last.type='button';last.addEventListener('click',goLast);lastButtons.push(last);
-    row.append(nova,last);wrap.append(search,row);return wrap;
+    row.append(nova,last);wrap.append(search,row,buildTheme());return wrap;
+  }
+  /* Tema: Claro, Noturno ou Automático (segue o sistema). Salvo no aparelho. */
+  const themeKey='playbook-tema',themeGroups=[];
+  const getTheme=()=>{try{const t=localStorage.getItem(themeKey);return t==='light'||t==='dark'?t:'auto';}catch{return 'auto';}};
+  function applyTheme(t){
+    const root=document.documentElement;if(t==='auto'){delete root.dataset.theme;root.style.colorScheme='';}else{root.dataset.theme=t;root.style.colorScheme=t;}
+    document.querySelectorAll('meta[name="theme-color"]').forEach(m=>{const light=(m.media||'').includes('light');m.content=t==='auto'?(light?'#f4f5ef':'#0c0c0a'):(t==='light'?'#f4f5ef':'#0c0c0a');});
+    themeGroups.forEach(g=>g.querySelectorAll('button').forEach(b=>{const on=b.dataset.theme===t;b.classList.toggle('active',on);b.setAttribute('aria-checked',on);}));
+  }
+  function buildTheme(){
+    const box=el('div','theme-pick');box.setAttribute('role','radiogroup');box.setAttribute('aria-label','Tema');
+    box.append(el('span','theme-label','Tema'));
+    const seg=el('div','theme-seg');
+    [['light','Claro'],['dark','Noturno'],['auto','Automático']].forEach(([v,label])=>{
+      const b=el('button','theme-opt',label);b.type='button';b.dataset.theme=v;b.setAttribute('role','radio');
+      b.title=v==='auto'?'Segue o tema do sistema':'Sempre '+label.toLowerCase();
+      b.addEventListener('click',()=>{try{v==='auto'?localStorage.removeItem(themeKey):localStorage.setItem(themeKey,v);}catch{}applyTheme(v);});
+      seg.append(b);
+    });
+    box.append(seg);themeGroups.push(box);return box;
   }
   document.querySelector('.topbar')?.append(buildTools('side-tools'));
   document.querySelector('main')?.prepend(buildTools('mobile-tools'));
   updateLast();
+  applyTheme(getTheme());
 
   // ---------- Respostas rápidas: grupos e índice ----------
   {
