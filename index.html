@@ -1,54 +1,63 @@
 <!doctype html>
 <html lang="pt-BR"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Playbook SDR · Direct Mendes</title>
+<title>Playbook SDR · Global Brand</title>
 <meta name="color-scheme" content="dark light">
-<meta name="theme-color" content="#0E1217">
+<meta name="theme-color" content="#f4f5ef" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0c0c0a" media="(prefers-color-scheme: dark)">
+<meta name="apple-mobile-web-app-status-bar-style" content="black">
+<meta name="apple-mobile-web-app-title" content="Playbook SDR">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="manifest" href="./manifest.webmanifest">
-<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="icon" href="./icon.svg?v=gb" type="image/svg+xml">
 <link rel="apple-touch-icon" href="./icon-180.png">
+<link rel="preload" href="./fonts/inter-latin-v1.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="./app.css">
 <style>
+  /* Kit de marca Global Brand (Design System no Claude Design, 06/12/2026): mesmos
+     tokens nos temas claro e noturno. Os balões seguem o azul do Instagram de propósito. */
+  @font-face{font-family:"Inter";src:url("./fonts/inter-latin-v1.woff2") format("woff2");font-weight:400 800;font-display:swap;}
+  @font-face{font-family:"Inter Tight";src:url("./fonts/inter-tight-800-latin-v1.woff2") format("woff2");font-weight:800;font-display:swap;}
   :root{
-    --bg:#0E1217; --panel:#161C24; --panel2:#1E2630; --border:#2A333F;
-    --text:#E7ECF2; --muted:#8B98A8; --faint:#5D6875;
-    --accent:#F2A93B; --accent-soft:rgba(242,169,59,.14); --accent-ink:#241701;
-    --good:#37C28C; --good-soft:rgba(55,194,140,.14); --good-ink:#06231a;
-    --crit:#E9634E; --crit-soft:rgba(233,99,78,.12);
-    --a:#7BA0F0; --a-soft:rgba(123,160,240,.13); --a-bd:#5E7FD6;
-    --b:#F2A93B; --b-soft:rgba(242,169,59,.14); --b-bd:#F2A93B;
-    --mono:ui-monospace,"Cascadia Code","Cascadia Mono","JetBrains Mono",Consolas,"SF Mono",monospace;
-    --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+    --bg:#0c0c0a; --panel:#171714; --panel2:#1c1c19; --border:#27271f;
+    --text:#f4f5ef; --muted:#9c9c94; --faint:#83837a;
+    --accent:#96bf48; --accent-soft:#1e2716; --accent-ink:#0c0c0a;
+    --good:#b4df78; --good-soft:#1e2716; --good-ink:#0c0c0a;
+    --crit:#e0675c; --crit-soft:#2a1614;
+    --a:#f4f5ef; --a-soft:#1c1c19; --a-bd:#6b6b5e;
+    --b:#96bf48; --b-soft:#1e2716; --b-bd:#96bf48;
+    --mono:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+    --sans:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;
+    --display:"Inter Tight",Inter,system-ui,sans-serif;
   }
   @media (prefers-color-scheme: light){
     :root{
-      --bg:#EEF1F5; --panel:#FFFFFF; --panel2:#F4F6F9; --border:#D7DDE5;
-      --text:#141D27; --muted:#54626F; --faint:#8593A0;
-      --accent:#96590C; --accent-soft:rgba(150,89,12,.10); --accent-ink:#fff;
-      --good:#0F7A56; --good-soft:rgba(15,122,86,.10); --good-ink:#fff;
-      --crit:#C43C2B; --crit-soft:rgba(196,60,43,.09);
-      --a:#3C64D2; --a-soft:rgba(60,100,210,.09); --a-bd:#3C64D2;
-      --b:#96590C; --b-soft:rgba(150,89,12,.10); --b-bd:#96590C;
+    --bg:#ffffff; --panel:#ffffff; --panel2:#f4f5ef; --border:#e3e5dc;
+    --text:#0e0e0e; --muted:#55574f; --faint:#66685f;
+    --accent:#3e7a22; --accent-soft:#eef5e0; --accent-ink:#ffffff;
+    --good:#3e7a22; --good-soft:#eef5e0; --good-ink:#ffffff;
+    --crit:#c0392b; --crit-soft:#fbeae8;
+    --a:#0e0e0e; --a-soft:#f4f5ef; --a-bd:#8e9186;
+    --b:#3e7a22; --b-soft:#eef5e0; --b-bd:#96bf48;
     }
   }
   :root[data-theme="dark"]{
-    --bg:#0E1217; --panel:#161C24; --panel2:#1E2630; --border:#2A333F;
-    --text:#E7ECF2; --muted:#8B98A8; --faint:#5D6875;
-    --accent:#F2A93B; --accent-soft:rgba(242,169,59,.14); --accent-ink:#241701;
-    --good:#37C28C; --good-soft:rgba(55,194,140,.14); --good-ink:#06231a;
-    --crit:#E9634E; --crit-soft:rgba(233,99,78,.12);
-    --a:#7BA0F0; --a-soft:rgba(123,160,240,.13); --a-bd:#5E7FD6;
-    --b:#F2A93B; --b-soft:rgba(242,169,59,.14); --b-bd:#F2A93B;
+    --bg:#0c0c0a; --panel:#171714; --panel2:#1c1c19; --border:#27271f;
+    --text:#f4f5ef; --muted:#9c9c94; --faint:#83837a;
+    --accent:#96bf48; --accent-soft:#1e2716; --accent-ink:#0c0c0a;
+    --good:#b4df78; --good-soft:#1e2716; --good-ink:#0c0c0a;
+    --crit:#e0675c; --crit-soft:#2a1614;
+    --a:#f4f5ef; --a-soft:#1c1c19; --a-bd:#6b6b5e;
+    --b:#96bf48; --b-soft:#1e2716; --b-bd:#96bf48;
   }
   :root[data-theme="light"]{
-    --bg:#EEF1F5; --panel:#FFFFFF; --panel2:#F4F6F9; --border:#D7DDE5;
-    --text:#141D27; --muted:#54626F; --faint:#8593A0;
-    --accent:#96590C; --accent-soft:rgba(150,89,12,.10); --accent-ink:#fff;
-    --good:#0F7A56; --good-soft:rgba(15,122,86,.10); --good-ink:#fff;
-    --crit:#C43C2B; --crit-soft:rgba(196,60,43,.09);
-    --a:#3C64D2; --a-soft:rgba(60,100,210,.09); --a-bd:#3C64D2;
-    --b:#96590C; --b-soft:rgba(150,89,12,.10); --b-bd:#96590C;
+    --bg:#ffffff; --panel:#ffffff; --panel2:#f4f5ef; --border:#e3e5dc;
+    --text:#0e0e0e; --muted:#55574f; --faint:#66685f;
+    --accent:#3e7a22; --accent-soft:#eef5e0; --accent-ink:#ffffff;
+    --good:#3e7a22; --good-soft:#eef5e0; --good-ink:#ffffff;
+    --crit:#c0392b; --crit-soft:#fbeae8;
+    --a:#0e0e0e; --a-soft:#f4f5ef; --a-bd:#8e9186;
+    --b:#3e7a22; --b-soft:#eef5e0; --b-bd:#96bf48;
   }
   *{box-sizing:border-box;}
   html,body{margin:0;}
@@ -169,7 +178,7 @@
 </head><body>
 
 <div class="topbar">
-  <div class="brand">Playbook SDR · Direct Mendes</div>
+  <div class="brand"><svg class="brand-globe" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="7" fill="#0c0c0a"/><g fill="none" stroke="#96bf48" stroke-width="2.3" stroke-linecap="round"><circle cx="16" cy="16" r="10.5"/><ellipse cx="16" cy="16" rx="4.3" ry="10.5"/><line x1="5.5" y1="16" x2="26.5" y2="16"/></g></svg><span class="brand-text"><b>Global Brand</b><span>Playbook SDR</span></span></div>
   <nav class="tabs" id="mainTabs">
     <button class="tab active" data-tab="abertura">Abertura</button>
     <button class="tab" data-tab="trilhaA">Trilha A</button>
