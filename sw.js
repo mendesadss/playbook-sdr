@@ -1,4 +1,4 @@
-const CACHE = "playbook-sdr-v26";
+const CACHE = "playbook-sdr-v27";
 const ASSETS = [
   "./",
   "./index.html",
