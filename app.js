@@ -213,6 +213,11 @@
       ['Dinheiro',['Lead pergunta quanto precisa ter pra começar','Lead pergunta o preço e quanto precisa investir','Lead tem menos de 2 mil de caixa','Lead diz que não tem caixa','Lead quer pagar depois, dividir o lucro ou ser sócio','Lead pergunta quanto dá pra ganhar e em quanto tempo']],
       ['Mentoria e call',['Lead não sabe o que é dropshipping','Lead quer saber como funciona a mentoria','Lead pergunta se tem curso','Lead pergunta como funciona a call']],
       ['Confiança e momento',['Lead desconfia, já caiu em golpe ou pede prova de resultado','Lead pergunta quem é o Mendes ou pede credibilidade','Lead diz que não é prioridade agora']],
+      ["Operação e números",["Lead pergunta como estruturar Google Ads e Merchant Center em mais de uma loja","Lead pergunta a margem de lucro por venda depois de todos os custos","Lead pergunta o CPA médio e a taxa de conversão esperada","Lead pergunta qual gateway de pagamento usamos","Lead pergunta se garantimos que ele vai aprender a operação e começar a rodar"]],
+      ["Fornecedores e logística",["Lead pergunta qual plataforma de fornecedores usamos","Lead pergunta quais empresas fazem a logística das entregas"]],
+      ["Mercado europeu",["Lead pergunta em quais países da Europa a operação vende","Lead pergunta que tipos de produto vendemos nesses países"]],
+      ["Investimento em tráfego",["Lead pergunta o orçamento diário ideal pra rodar uma campanha"]],
+      ["Mentoria",["Lead pergunta como funciona a mentoria na prática"]],
     ];
     const grid=document.querySelector('#panel-rapidas .qr-grid');
     if(grid){
