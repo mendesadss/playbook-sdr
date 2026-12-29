@@ -210,7 +210,7 @@
   // ---------- Respostas rápidas: grupos e índice ----------
   {
     const groups=[
-      ['Dinheiro',['Lead pergunta quanto precisa ter pra começar','Lead pergunta o preço e quanto precisa investir','Lead tem menos de 2 mil de caixa','Lead diz que não tem caixa','Lead quer pagar depois, dividir o lucro ou ser sócio','Lead pergunta quanto dá pra ganhar e em quanto tempo']],
+      ['Dinheiro',['Lead pergunta quanto precisa ter pra começar','Lead pergunta o preço e quanto precisa investir','Lead tem R$ 2 mil de caixa ou menos','Lead diz que não tem caixa','Lead quer pagar depois, dividir o lucro ou ser sócio','Lead pergunta quanto dá pra ganhar e em quanto tempo']],
       ['Mentoria e call',['Lead não sabe o que é dropshipping','Lead quer saber como funciona a mentoria','Lead pergunta se tem curso','Lead pergunta como funciona a call']],
       ['Confiança e momento',['Lead desconfia, já caiu em golpe ou pede prova de resultado','Lead pergunta quem é o Mendes ou pede credibilidade','Lead diz que não é prioridade agora']],
       ["Operação e números",["Lead pergunta como estruturar Google Ads e Merchant Center em mais de uma loja","Lead pergunta a margem de lucro por venda depois de todos os custos","Lead pergunta o CPA médio e a taxa de conversão esperada","Lead pergunta qual gateway de pagamento usamos","Lead pergunta se garantimos que ele vai aprender a operação e começar a rodar"]],
