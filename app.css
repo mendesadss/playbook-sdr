@@ -46,7 +46,6 @@ button:focus-visible,select:focus-visible,.fk:focus-visible{outline:3px solid va
  .app-toast{bottom:calc(76px + env(safe-area-inset-bottom,0px));width:max-content}
 }
 
-.vartabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
 /* Texto que o SDR troca antes de enviar */
 .bbl .ph{background:#FFE58A;color:#3A2A00;border-radius:4px;padding:0 3px;font-weight:600}
 /* Balão já copiado nesta conversa */

@@ -95,18 +95,7 @@
     e.addEventListener('keydown',ev=>{if(ev.key==='Enter'||ev.key===' '){ev.preventDefault();e.click();}});
   });
 
-  // ---------- Variação da abertura ----------
-  let pickVar=()=>{},pickQr=()=>{};
-  {
-    const vcards=[...document.querySelectorAll('#panel-abertura .card')].filter(c=>c.querySelector('.card-tag')?.textContent.includes('variação'));
-    if(vcards.length>1){
-      const bar=el('div','vartabs');
-      pickVar=i=>{state.variacao=i;save();vcards.forEach((c,k)=>c.classList.toggle('route-hidden',k!==i));bar.querySelectorAll('.subtab').forEach((b,k)=>{b.classList.toggle('active',k===i);b.setAttribute('aria-pressed',k===i);});};
-      vcards.forEach((c,i)=>{const b=el('button','subtab','Variação '+(i+1));b.addEventListener('click',()=>pickVar(i));bar.append(b);c.dataset.variacao=i;});
-      vcards[0].before(bar);
-      pickVar(Number.isInteger(state.variacao)&&state.variacao<vcards.length?state.variacao:0);
-    }
-  }
+  let pickQr=()=>{};
 
   // ---------- Levar a qualquer card (busca, último copiado, links) ----------
   function reveal(target){
@@ -115,7 +104,6 @@
     if(sub)showSub(state.tab,sub.id.replace('sub-',''));
     const card=target.closest('.card,.qr')||target;
     const r=routes.indexOf(card);if(r>=0){state.scenario=String(r);scenario();}
-    if(card.dataset.variacao!=null)pickVar(Number(card.dataset.variacao));
     if(card.classList.contains('qr'))pickQr(card);
     render();save();
     requestAnimationFrame(()=>{target.scrollIntoView({block:'center',behavior:'instant'});card.classList.remove('flash');void card.offsetWidth;card.classList.add('flash');});
@@ -152,7 +140,7 @@
   function updateLast(){lastButtons.forEach(b=>b.hidden=!state.last);}
   function goLast(){const i=copyButtons.findIndex((b,k)=>sentKey(b,k)===state.last);if(i>=0)reveal(copyButtons[i]);}
   function newConversation(){
-    const variacao=state.variacao;state={tab:'abertura',...fresh(),variacao};
+    state={tab:'abertura',...fresh()};
     copyButtons.forEach(b=>markSent(b,false));scenario();render();save();updateLast();
     document.querySelectorAll('.tool-search input').forEach(inp=>{inp.value='';inp.dispatchEvent(new Event('input'));});
     requestAnimationFrame(()=>scrollTo({top:0,behavior:'instant'}));notify('Nova conversa. Marcas de copiado zeradas.');
@@ -210,7 +198,7 @@
   // ---------- Respostas rápidas: grupos e índice ----------
   {
     const groups=[
-      ['Dinheiro',['Lead pergunta quanto precisa ter pra começar','Lead pergunta o preço e quanto precisa investir','Lead tem R$ 2 mil de caixa ou menos','Lead diz que não tem caixa','Lead quer pagar depois, dividir o lucro ou ser sócio','Lead pergunta quanto dá pra ganhar e em quanto tempo']],
+      ['Dinheiro',['Lead pergunta quanto precisa ter pra começar','Lead pergunta o preço e quanto precisa investir','Lead tem R$ 2 mil de caixa ou menos','Lead diz que não tem caixa','Lead quer a página do Global 10K','Lead quer pagar depois, dividir o lucro ou ser sócio','Lead pergunta quanto dá pra ganhar e em quanto tempo']],
       ['Mentoria e call',['Lead não sabe o que é dropshipping','Lead quer saber como funciona a mentoria','Lead pergunta se tem curso','Lead pergunta como funciona a call']],
       ['Confiança e momento',['Lead desconfia, já caiu em golpe ou pede prova de resultado','Lead pergunta quem é o Mendes ou pede credibilidade','Lead diz que não é prioridade agora']],
       ["Operação e números",["Lead pergunta como estruturar Google Ads e Merchant Center em mais de uma loja","Lead pergunta a margem de lucro por venda depois de todos os custos","Lead pergunta o CPA médio e a taxa de conversão esperada","Lead pergunta qual gateway de pagamento usamos","Lead pergunta se garantimos que ele vai aprender a operação e começar a rodar"]],
